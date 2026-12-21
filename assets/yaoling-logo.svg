@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="140" viewBox="0 0 520 140" role="img" aria-label="曜灵设计工作室">
+  <rect width="520" height="140" rx="24" fill="#F7FAFF"/>
+  <g transform="translate(18 15)">
+    <circle cx="55" cy="55" r="34" fill="none" stroke="#24C3D8" stroke-width="11"/>
+    <circle cx="55" cy="55" r="18" fill="none" stroke="#1767A6" stroke-width="10"/>
+    <circle cx="55" cy="55" r="8" fill="#1767A6"/>
+    <path d="M14 95 L55 54 L82 81 L106 57 L98 75 L106 57 L121 62 L113 42 L123 24 L91 31 L105 41 L82 64 L55 37 L14 78 Z" fill="#1767A6"/>
+    <path d="M55 37 L82 64 L106 40 L125 21 L119 48 L106 57 L82 81 L55 54 L14 95 L14 78 Z" fill="#20C4D7" opacity=".9"/>
+  </g>
+  <g fill="#102A56">
+    <text x="170" y="72" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="36" font-weight="800" letter-spacing="2">曜灵设计</text>
+    <text x="172" y="103" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#1767A6">YAOLING WORKS</text>
+  </g>
+</svg>

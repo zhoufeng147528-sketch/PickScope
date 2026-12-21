@@ -197,4 +197,40 @@ document.addEventListener('DOMContentLoaded', function () {
     el.textContent = new Date().getFullYear();
   });
 
+  // ============================================================
+  // Bilingual Language Switch
+  // ============================================================
+  const languageButtons = document.querySelectorAll('.language-button');
+  const translatedElements = document.querySelectorAll('[data-i18n]');
+
+  function setLanguage(language) {
+    const normalizedLanguage = language === 'zh' ? 'zh' : 'en';
+    document.documentElement.lang = normalizedLanguage === 'zh' ? 'zh-CN' : 'en';
+
+    translatedElements.forEach(function (element) {
+      const translatedText = element.getAttribute('data-' + normalizedLanguage);
+      if (translatedText) element.textContent = translatedText;
+    });
+
+    languageButtons.forEach(function (button) {
+      const isActive = button.dataset.language === normalizedLanguage;
+      button.classList.toggle('active', isActive);
+      button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    });
+
+    document.title = normalizedLanguage === 'zh'
+      ? '曜灵设计工作室 — 品牌视觉与数字增长'
+      : 'Yaoling Works — Brand Design & Digital Growth';
+
+    localStorage.setItem('yaoling-language', normalizedLanguage);
+  }
+
+  languageButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      setLanguage(button.dataset.language);
+    });
+  });
+
+  setLanguage(localStorage.getItem('yaoling-language') || 'en');
+
 });
